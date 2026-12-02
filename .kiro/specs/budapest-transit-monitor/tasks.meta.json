@@ -1,0 +1,396 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Set up backend project scaffold and dependencies": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305319
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573315830
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573559107
+      }
+    ],
+    "2. Define shared data models": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305355
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573562981
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573655846
+      }
+    ],
+    "3. Implement GtfsLoader for static GTFS parsing": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305380
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573665125
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573857030
+      }
+    ],
+    "4. Implement GtfsRepository query layer with mode/color mapping": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305412
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573873070
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789574115949
+      }
+    ],
+    "5. Implement MockDataProvider": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305450
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573677062
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573858490
+      }
+    ],
+    "6. Implement RealtimeService with background polling and status": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305493
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573873779
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789574117080
+      }
+    ],
+    "7. Implement DelayComputer for per-route delays and problem scores": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305519
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789574129758
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789574786434
+      }
+    ],
+    "8. Implement WeatherService (Open-Meteo)": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305544
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573678298
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573859500
+      }
+    ],
+    "9. Implement FeatureBuilder and TravelTimeModel (scikit-learn)": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305572
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789574132111
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789574787161
+      }
+    ],
+    "10. Provide a training script and initial model artifact": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305605
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789574793041
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789575054445
+      }
+    ],
+    "11. Implement DepartureService": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305637
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789574130721
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789574783567
+      }
+    ],
+    "12. Implement PredictionService (prediction + timeline)": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305660
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789574793977
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789575055595
+      }
+    ],
+    "13. Wire up REST endpoints with the data_status envelope": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305687
+      },
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789575060253
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789575834459
+      }
+    ],
+    "14. Scaffold the React + Tailwind frontend": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305713
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789575838887
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789576915305
+      }
+    ],
+    "15. Implement DataStatusBadge and WeatherWidget (header)": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305744
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789576929553
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789577213769
+      }
+    ],
+    "16. Implement TransitMap with geolocation and color-coded stops": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305770
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789576930954
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789577215220
+      }
+    ],
+    "17. Implement LocalLinesList with map highlight": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305795
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789577223346
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789577445027
+      }
+    ],
+    "18. Implement ProblematicRoutesList (Top 5)": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305819
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789576932362
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789577216513
+      }
+    ],
+    "19. Implement RouteSelector (line and stop search)": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305851
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789576933395
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789577217618
+      }
+    ],
+    "20. Implement DeparturesPanel and PredictionPanel (two columns)": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305886
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789577224746
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789577446491
+      }
+    ],
+    "21. Implement ArrivalTimeline": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305911
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789577225880
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789577447408
+      }
+    ],
+    "22. Assemble the Dashboard layout and periodic refresh": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305938
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789577452026
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789577705961
+      }
+    ],
+    "23. End-to-end verification against live and simulated-outage modes": [
+      {
+        "executionId": "a455b667-4281-46b6-adc3-58390092b8a9",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789573305963
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789577710473
+      },
+      {
+        "executionId": "2f0e3266-4c38-4a66-ac13-a17b2d256d4d",
+        "chatSessionId": "sess_1485f543-8b3f-4446-9c33-3ef71d649633",
+        "timestamp": 1789578487592
+      }
+    ]
+  }
+}

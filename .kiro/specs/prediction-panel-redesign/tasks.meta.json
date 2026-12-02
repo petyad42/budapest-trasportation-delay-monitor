@@ -1,0 +1,224 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Implement `frontend/src/lib/predictionText.ts`": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792172349206
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792172356757
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792180961604
+      }
+    ],
+    "2.1 Implement the destination selector with downstream scoping": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792172349251
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792180969321
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181111728
+      }
+    ],
+    "2.2 Wire `selectedDestination` into Dashboard lifted state": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792172349280
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181114892
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181268842
+      }
+    ],
+    "3.1 Implement the Next ride block": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792172349314
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181291409
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181425005
+      }
+    ],
+    "4.1 Implement the Journey estimate block": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792172349352
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181292806
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181425950
+      }
+    ],
+    "5.1 Implement the Reliability block": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792172349379
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181294175
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181427359
+      }
+    ],
+    "6. Checkpoint - ensure all tests pass": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792172349404
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181438677
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181579020
+      }
+    ],
+    "7.1 Enforce the recorded no-backend-change decision": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792172349431
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181295126
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181428476
+      }
+    ],
+    "8.1 Compose the three blocks into PredictionPanel": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792172349462
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181585572
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181781119
+      }
+    ],
+    "8.3 Run the verification commands and fix regressions": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792172349495
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181784514
+      },
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181948337
+      }
+    ],
+    "1. Plain-language formatting and verdict helpers (pure module)": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792180961657
+      }
+    ],
+    "2. Destination selector and Dashboard state": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181268876
+      }
+    ],
+    "3. Next ride block": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181425049
+      }
+    ],
+    "4. Journey estimate block": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181425982
+      }
+    ],
+    "5. Reliability block": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181427392
+      }
+    ],
+    "7. Design-gated backend decision (approval gate)": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181428507
+      }
+    ],
+    "8. Wire up the redesigned panel and verify": [
+      {
+        "executionId": "924598a7-30b5-4ac0-96bb-dbc844b96f87",
+        "chatSessionId": "sess_aaa0b179-2d6f-449c-950c-88fa4f8ae30a",
+        "timestamp": 1792181948378
+      }
+    ]
+  }
+}
